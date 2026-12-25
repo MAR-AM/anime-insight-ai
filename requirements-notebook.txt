@@ -1,0 +1,5 @@
+-r requirements.txt
+jupyterlab>=4,<5
+matplotlib>=3.9,<4
+mlflow>=3,<4
+seaborn>=0.13,<0.14
